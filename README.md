@@ -45,6 +45,7 @@ Maintained by [Smarfle](https://www.smarfle.com). Pull requests are welcome.
 
 - [EPA Section 608](https://www.epa.gov/section608) - Refrigerant handling rules and technician certification.
 - [ACCA](https://www.acca.org) - Air Conditioning Contractors of America, standards such as Manual J and contractor training.
+- [HVAC maintenance agreement guide](https://origindatapartners.com/guides/hvac-maintenance-agreement) - What a maintenance agreement should include: covered equipment, visit tasks, exclusions, renewal and a sample outline.
 
 ## Plumbing
 
