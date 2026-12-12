@@ -117,6 +117,7 @@ Maintained by [Smarfle](https://www.smarfle.com). Pull requests are welcome.
 - [Free field service templates](https://smarfle.github.io/field-service-templates/) - 24 Google Sheets and 13 Google Docs for estimates, invoices, schedules, work orders, payroll and service agreements, each explained on its own page.
 - [Smarfle Field Service Library](https://sites.google.com/view/smarfle-field-service-library) - A toolkit page per trade with first-year advice, templates and common questions.
 - [Smarfle Lead API examples](https://github.com/smarfle/smarfle-lead-api) - Send leads from forms, Zapier or your own code into Smarfle.
+- [Mobile quote request checklist](https://recoverrevenue.company/resources/mobile-quote-request-checklist) - Free five-minute test for whether a mobile quote form submits, reaches your inbox, and confirms receipt to the customer.
 
 ## Contributing
 
