@@ -66,6 +66,7 @@ Maintained by [Smarfle](https://www.smarfle.com). Pull requests are welcome.
 - [ISSA](https://www.issa.com) - The worldwide cleaning industry association, with training and the CIMS standard.
 - [ARCSI](https://www.arcsi.org) - Association of Residential Cleaning Services International, for house cleaning companies.
 - [EPA selected disinfectants](https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants) - EPA-registered disinfectants for specific germs.
+- [InvoiceVan House Cleaning Cost Calculator](https://invoicevan.com/house-cleaning-cost-calculator) - Free, no-login U.S. residential cleaning ranges by home size, visit frequency, condition and extras such as oven cleaning (maker).
 
 ## Pressure washing
 
